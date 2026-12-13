@@ -7,6 +7,8 @@ Programa em Python que calcula quanto cada aparelho elétrico consome por mês, 
 - João Guilherme Dias de Andrade - 20260009480
 - Davi Serejo Lopes de Souza - 20260009829
 - Arthur Felipe Oliveira Silva - 20260009981
+- Cayo Felipe Moura luz Ferreira - 2026000992
+- Caio Denis Silva Sena - 20260009936
 
 **Disciplina:** Fundamentos da Computação – Avaliação P3
 **Curso:** Bacharelado Interdisciplinar em Ciência e Tecnologia (BICT)
@@ -293,3 +295,17 @@ Também foi muito valioso ver como o conhecimento pode ser aplicado na prática.
 Na prática, a disciplina me ensinou a analisar um problema com calma, a raciocinar passo a passo, a ter paciência quando o código não funciona de primeira e, principalmente, a decompor um problema grande em partes menores para resolvê-lo da melhor maneira possível. Aprendi que programar exige planejamento e persistência, e não apenas escrever linhas de código.
 
 Por fim, a disciplina ampliou a minha forma de ver a programação e mudou a maneira como encaro os desafios, tanto na vida acadêmica quanto fora dela. Sou grato ao professor pela dedicação e por todo o conhecimento compartilhado.
+
+### Cayo Felipe Moura luz Ferreira 
+dentro do projeto , a parte mais difícil foi o código, principalmente a validação de entrada, com while, try/except e as condições. Lidei com isso estudando mais, testando o programa aos poucos, errando e corrigindo, e pedindo ajuda ao grupo. Cada erro resolvido me dava mais confiança para seguir em frente. O conceito que ficou mais claro depois de aplicá-lo em um problema real foi a validação de entrada com laço de repetição. Na teoria, o while True com try/except parecia abstrato. Quando percebi que o programa travava ao digitar 0,85 com vírgula, entendi por que existe o tratamento de erro e por que o .replace(",", ".") faz diferença. Aprendi que um programa precisa pensar no usuário real, que erra, digita de formas diferentes e não segue o que o programador imaginou.
+Se o projeto continuasse, eu acrescentaria as bandeiras tarifárias (verde, amarela e vermelha), que mudam o valor da conta conforme o mês, e a divisão da conta entre moradores, para que cada pessoa veja quanto deve pagar de acordo com o seu consumo. Também guardaria o histórico de consumo em um arquivo, para acompanhar a evolução mês a mês. Assim, o programa ficaria mais útil na vida real, em casa e em repúblicas de estudantes.
+### Caio Denis Silva Sena
+Ao longo da disciplina de Fundamentos da Computação, tive a oportunidade de conhecer e compreender melhor diversos conceitos importantes da área da tecnologia e da computação. Considero que foi uma disciplina muito importante para minha formação acadêmica, pois me proporcionou conhecimentos que antes eu não tinha ou conhecia apenas superficialmente.
+
+Durante as aulas, estudamos conteúdos como pensamento computacional, lógica de programação, algoritmos, sistemas de numeração, conversão de bases, tabela ASCII, hardware, ciclo de vida de software e estruturas de dados. Também tivemos contato com a linguagem de programação Python, desenvolvendo atividades práticas envolvendo variáveis, condicionais, estruturas de repetição, listas, dicionários e operações de CRUD.
+
+No início, alguns assuntos foram um pouco difíceis de compreender, principalmente a lógica de programação, as conversões de bases numéricas e a resolução de problemas por meio de algoritmos. Entretanto, com as explicações e a realização das atividades práticas, fui conseguindo entender melhor os conteúdos e desenvolver meu raciocínio lógico.
+
+Um dos aspectos que mais gostei foi aprender a utilizar a programação para resolver problemas do cotidiano, como na criação de calculadoras e sistemas simples de controle de despesas. Isso me ajudou a perceber que a computação não está presente apenas nos computadores, mas também em diversas situações do nosso dia a dia.
+
+De modo geral, considero que a disciplina foi uma experiência bastante positiva e enriquecedora. Além dos conhecimentos técnicos adquiridos, aprendi a ter mais paciência, atenção e capacidade de raciocínio para solucionar problemas. Acredito que os assuntos estudados serão importantes para as próximas disciplinas e para minha futura atuação profissional na área de Ciência e Tecnologia.
