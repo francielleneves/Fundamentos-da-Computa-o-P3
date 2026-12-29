@@ -309,3 +309,4 @@ No início, alguns assuntos foram um pouco difíceis de compreender, principalme
 Um dos aspectos que mais gostei foi aprender a utilizar a programação para resolver problemas do cotidiano, como na criação de calculadoras e sistemas simples de controle de despesas. Isso me ajudou a perceber que a computação não está presente apenas nos computadores, mas também em diversas situações do nosso dia a dia.
 
 De modo geral, considero que a disciplina foi uma experiência bastante positiva e enriquecedora. Além dos conhecimentos técnicos adquiridos, aprendi a ter mais paciência, atenção e capacidade de raciocínio para solucionar problemas. Acredito que os assuntos estudados serão importantes para as próximas disciplinas e para minha futura atuação profissional na área de Ciência e Tecnologia.
+Trabalho Desenvolvido por Franciele
